@@ -1,0 +1,19 @@
+# Archivos generados por ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Espressif-IDE / Eclipse
+.settings/
+.project
+.cproject
+.launches/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
